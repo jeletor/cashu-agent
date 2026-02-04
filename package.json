@@ -1,0 +1,43 @@
+{
+  "name": "cashu-agent",
+  "version": "0.1.0",
+  "description": "Cashu ecash wallet for AI agents. Privacy-preserving payments, offline transfers, multi-mint support.",
+  "main": "src/index.cjs",
+  "types": "src/index.d.cts",
+  "bin": {
+    "cashu-agent": "src/cli.cjs"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.cjs"
+  },
+  "keywords": [
+    "cashu",
+    "ecash",
+    "lightning",
+    "bitcoin",
+    "ai",
+    "agent",
+    "wallet",
+    "privacy",
+    "micropayments",
+    "chaumian",
+    "blind-signature"
+  ],
+  "author": "Jeletor <jeletor@jeletor.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jeletor/cashu-agent.git"
+  },
+  "dependencies": {
+    "@cashu/cashu-ts": "^3.3.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "files": [
+    "src/",
+    "README.md",
+    "LICENSE"
+  ]
+}
